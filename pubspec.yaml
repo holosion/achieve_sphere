@@ -1,0 +1,45 @@
+name: achieve_sphere
+description: AchieveSphere — student productivity, study tracking, and fitness.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  sqflite: ^2.4.1
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  shared_preferences: ^2.3.3
+  fl_chart: ^0.70.2
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  intl: ^0.20.2
+  uuid: ^4.5.1
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+  pedometer: ^4.1.1
+  permission_handler: ^11.3.1
+  crypto: ^3.0.6
+  flutter_timezone: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/app_icon.png
+
+flutter_launcher_icons:
+  android: true
+  image_path: assets/app_icon.png
+  adaptive_icon_background: "#1B1F3B"
+  adaptive_icon_foreground: assets/app_icon.png
